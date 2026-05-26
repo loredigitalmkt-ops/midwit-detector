@@ -2,7 +2,7 @@
 
 Un test in stile meme che ti piazza sulla bell curve dell'IQ in base a quanto sei "midwit". Non è scientifico, è satirico.
 
----
+--- 
 
 ## Sviluppo locale
 
